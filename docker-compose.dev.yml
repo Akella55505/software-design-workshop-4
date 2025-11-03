@@ -2,7 +2,7 @@ services:
   db_postgres:
     container_name: 'db_boilerplate'
     image: 'postgres:14.2-alpine'
-    restart: always
+    restart: on-failure:3
     env_file:
       - .env
     ports:
